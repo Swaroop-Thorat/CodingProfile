@@ -672,3 +672,5 @@
 | 334 | GFG. Paint N Houses | GeeksforGeeks | Dynamic Programming | N/A | Java |
 
 | 335 | 3946. Maximum Number of Items From Sale I | LeetCode | Dynamic Programming | Medium | Java |
+
+| 336 | 2076. Process Restricted Friend Requests | LeetCode | Union-Find | Hard | Java |
