@@ -676,3 +676,5 @@
 | 336 | 2076. Process Restricted Friend Requests | LeetCode | Union-Find | Hard | Java |
 
 | 337 | 1357. Apply Discount Every n Orders | LeetCode | Hash Table | Medium | Java |
+
+| 338 | 1105. Filling Bookcase Shelves | LeetCode | Dynamic Programming | Medium | Java |
