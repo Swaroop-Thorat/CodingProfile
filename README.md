@@ -678,3 +678,5 @@
 | 337 | 1357. Apply Discount Every n Orders | LeetCode | Hash Table | Medium | Java |
 
 | 338 | 1105. Filling Bookcase Shelves | LeetCode | Dynamic Programming | Medium | Java |
+
+| 339 | 1061. Lexicographically Smallest Equivalent String | LeetCode | Union-Find | Medium | Java |
