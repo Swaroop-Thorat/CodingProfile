@@ -680,3 +680,5 @@
 | 338 | 1105. Filling Bookcase Shelves | LeetCode | Dynamic Programming | Medium | Java |
 
 | 339 | 1061. Lexicographically Smallest Equivalent String | LeetCode | Union-Find | Medium | Java |
+
+| 340 | 1202. Smallest String With Swaps | LeetCode | Union-Find | Medium | Java |
