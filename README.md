@@ -682,3 +682,5 @@
 | 339 | 1061. Lexicographically Smallest Equivalent String | LeetCode | Union-Find | Medium | Java |
 
 | 340 | 1202. Smallest String With Swaps | LeetCode | Union-Find | Medium | Java |
+
+| 341 | 2567. Minimum Score by Changing Two Elements | LeetCode | Sorting | Medium | Java |
