@@ -684,3 +684,5 @@
 | 340 | 1202. Smallest String With Swaps | LeetCode | Union-Find | Medium | Java |
 
 | 341 | 2567. Minimum Score by Changing Two Elements | LeetCode | Sorting | Medium | Java |
+
+| 342 | 3884. First Matching Character From Both Ends | LeetCode | String | Easy | Java |
