@@ -690,3 +690,5 @@
 | 343 | 3331. Find Subtree Sizes After Changes | LeetCode | Tree | Medium | Java |
 
 | 344 | 3561. Resulting String After Adjacent Removals | LeetCode | Stack | Medium | Java |
+
+| 345 | 191. Number of 1 Bits | LeetCode | Bit Manipulation | Easy | Java |
