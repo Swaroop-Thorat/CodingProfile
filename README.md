@@ -694,3 +694,5 @@
 | 345 | 191. Number of 1 Bits | LeetCode | Bit Manipulation | Easy | Java |
 
 | 346 | 2433. Find The Original Array of Prefix Xor | LeetCode | Bit Manipulation | Medium | Java |
+
+| 347 | 4130. Time Needed to Receive Candy | LeetCode | Simulation | Medium | Java |
