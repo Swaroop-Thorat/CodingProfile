@@ -696,3 +696,5 @@
 | 346 | 2433. Find The Original Array of Prefix Xor | LeetCode | Bit Manipulation | Medium | Java |
 
 | 347 | 4130. Time Needed to Receive Candy | LeetCode | Simulation | Medium | Java |
+
+| 348 | 4131. Decrypt the Message | LeetCode | String | Medium | Java |
