@@ -688,3 +688,5 @@
 | 342 | 3884. First Matching Character From Both Ends | LeetCode | String | Easy | Java |
 
 | 343 | 3331. Find Subtree Sizes After Changes | LeetCode | Tree | Medium | Java |
+
+| 344 | 3561. Resulting String After Adjacent Removals | LeetCode | Stack | Medium | Java |
