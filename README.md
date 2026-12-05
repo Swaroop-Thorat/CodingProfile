@@ -698,3 +698,5 @@
 | 347 | 4130. Time Needed to Receive Candy | LeetCode | Simulation | Medium | Java |
 
 | 348 | 4131. Decrypt the Message | LeetCode | String | Medium | Java |
+
+| 349 | 4132. Valid Prefix Sum Rearrangement | LeetCode | Greedy | Medium | Java |
