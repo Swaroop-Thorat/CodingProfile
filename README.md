@@ -692,3 +692,5 @@
 | 344 | 3561. Resulting String After Adjacent Removals | LeetCode | Stack | Medium | Java |
 
 | 345 | 191. Number of 1 Bits | LeetCode | Bit Manipulation | Easy | Java |
+
+| 346 | 2433. Find The Original Array of Prefix Xor | LeetCode | Bit Manipulation | Medium | Java |
