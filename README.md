@@ -700,3 +700,5 @@
 | 348 | 4131. Decrypt the Message | LeetCode | String | Medium | Java |
 
 | 349 | 4132. Valid Prefix Sum Rearrangement | LeetCode | Greedy | Medium | Java |
+
+| 350 | 2086. Minimum Number of Food Buckets to Feed the Hamsters | LeetCode | Greedy | Medium | Java |
