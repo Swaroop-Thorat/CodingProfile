@@ -706,3 +706,5 @@
 | 351 | 2256. Minimum Average Difference | LeetCode | Prefix Sum | Medium | Java |
 
 | 352 | 647. Palindromic Substrings | LeetCode | String | Medium | Java |
+
+| 353 | 507. Perfect Number | LeetCode | Math | Easy | Java |
