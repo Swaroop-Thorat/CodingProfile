@@ -702,3 +702,5 @@
 | 349 | 4132. Valid Prefix Sum Rearrangement | LeetCode | Greedy | Medium | Java |
 
 | 350 | 2086. Minimum Number of Food Buckets to Feed the Hamsters | LeetCode | Greedy | Medium | Java |
+
+| 351 | 2256. Minimum Average Difference | LeetCode | Prefix Sum | Medium | Java |
