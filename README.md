@@ -704,3 +704,5 @@
 | 350 | 2086. Minimum Number of Food Buckets to Feed the Hamsters | LeetCode | Greedy | Medium | Java |
 
 | 351 | 2256. Minimum Average Difference | LeetCode | Prefix Sum | Medium | Java |
+
+| 352 | 647. Palindromic Substrings | LeetCode | String | Medium | Java |
