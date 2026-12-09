@@ -708,3 +708,5 @@
 | 352 | 647. Palindromic Substrings | LeetCode | String | Medium | Java |
 
 | 353 | 507. Perfect Number | LeetCode | Math | Easy | Java |
+
+| 354 | 2301. Match Substring After Replacement | LeetCode | Hash Table | Hard | Java |
