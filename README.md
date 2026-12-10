@@ -710,3 +710,5 @@
 | 353 | 507. Perfect Number | LeetCode | Math | Easy | Java |
 
 | 354 | 2301. Match Substring After Replacement | LeetCode | Hash Table | Hard | Java |
+
+| 355 | 2295. Replace Elements in an Array | LeetCode | Hash Table | Medium | Java |
