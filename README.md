@@ -712,3 +712,5 @@
 | 354 | 2301. Match Substring After Replacement | LeetCode | Hash Table | Hard | Java |
 
 | 355 | 2295. Replace Elements in an Array | LeetCode | Hash Table | Medium | Java |
+
+| 356 | 2088. Count Fertile Pyramids in a Land | LeetCode | Matrix | Hard | Java |
