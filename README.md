@@ -714,3 +714,5 @@
 | 355 | 2295. Replace Elements in an Array | LeetCode | Hash Table | Medium | Java |
 
 | 356 | 2088. Count Fertile Pyramids in a Land | LeetCode | Matrix | Hard | Java |
+
+| 357 | 1992. Find All Groups of Farmland | LeetCode | Breadth-First Search | Medium | Java |
