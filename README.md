@@ -716,3 +716,5 @@
 | 356 | 2088. Count Fertile Pyramids in a Land | LeetCode | Matrix | Hard | Java |
 
 | 357 | 1992. Find All Groups of Farmland | LeetCode | Breadth-First Search | Medium | Java |
+
+| 358 | 3500. Minimum Cost to Divide Array Into Subarrays | LeetCode | Dynamic Programming | Hard | Java |
