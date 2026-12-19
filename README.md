@@ -718,3 +718,5 @@
 | 357 | 1992. Find All Groups of Farmland | LeetCode | Breadth-First Search | Medium | Java |
 
 | 358 | 3500. Minimum Cost to Divide Array Into Subarrays | LeetCode | Dynamic Programming | Hard | Java |
+
+| 359 | 1961. Check If String Is a Prefix of Array | LeetCode | Two Pointers | Easy | Java |
