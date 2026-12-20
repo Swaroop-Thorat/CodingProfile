@@ -720,3 +720,5 @@
 | 358 | 3500. Minimum Cost to Divide Array Into Subarrays | LeetCode | Dynamic Programming | Hard | Java |
 
 | 359 | 1961. Check If String Is a Prefix of Array | LeetCode | Two Pointers | Easy | Java |
+
+| 360 | 2104. Sum of Subarray Ranges | LeetCode | Array | Medium | Java |
