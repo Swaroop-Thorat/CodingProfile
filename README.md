@@ -722,3 +722,5 @@
 | 359 | 1961. Check If String Is a Prefix of Array | LeetCode | Two Pointers | Easy | Java |
 
 | 360 | 2104. Sum of Subarray Ranges | LeetCode | Array | Medium | Java |
+
+| 361 | 338. Counting Bits | LeetCode | Bit Manipulation | Easy | Java |
