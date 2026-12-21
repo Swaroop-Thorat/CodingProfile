@@ -730,3 +730,5 @@
 | 363 | 201. Bitwise AND of Numbers Range | LeetCode | Bit Manipulation | Medium | Java |
 
 | 364 | GFG. Original Array from Prefix Sums | GeeksforGeeks | Prefix Sum | N/A | Java |
+
+| 365 | GFG. Longest Common Substring | GeeksforGeeks | Dynamic Programming | N/A | Java |
