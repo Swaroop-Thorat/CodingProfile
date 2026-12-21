@@ -724,3 +724,5 @@
 | 360 | 2104. Sum of Subarray Ranges | LeetCode | Array | Medium | Java |
 
 | 361 | 338. Counting Bits | LeetCode | Bit Manipulation | Easy | Java |
+
+| 362 | 1318. Minimum Flips to Make a OR b Equal to c | LeetCode | Bit Manipulation | Medium | Java |
