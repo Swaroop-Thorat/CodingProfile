@@ -732,3 +732,5 @@
 | 364 | GFG. Original Array from Prefix Sums | GeeksforGeeks | Prefix Sum | N/A | Java |
 
 | 365 | GFG. Longest Common Substring | GeeksforGeeks | Dynamic Programming | N/A | Java |
+
+| 366 | 3545. Minimum Deletions for At Most K Distinct Characters | LeetCode | Greedy | Easy | Java |
