@@ -734,3 +734,5 @@
 | 365 | GFG. Longest Common Substring | GeeksforGeeks | Dynamic Programming | N/A | Java |
 
 | 366 | 3545. Minimum Deletions for At Most K Distinct Characters | LeetCode | Greedy | Easy | Java |
+
+| 367 | 1420. Build Array Where You Can Find The Maximum Exactly K Comparisons | LeetCode | Dynamic Programming | Hard | Java |
