@@ -742,3 +742,5 @@
 | 369 | 1680. Concatenation of Consecutive Binary Numbers | LeetCode | Bit Manipulation | Medium | Java |
 
 | 370 | 1310. XOR Queries of a Subarray | LeetCode | Bit Manipulation | Medium | Java |
+
+| 371 | 1461. Check If a String Contains All Binary Codes of Size K | LeetCode | Hash Table | Medium | Java |
