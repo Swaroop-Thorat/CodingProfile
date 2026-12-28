@@ -740,3 +740,5 @@
 | 368 | 3894. Traffic Signal Color | LeetCode | Simulation | Easy | Java |
 
 | 369 | 1680. Concatenation of Consecutive Binary Numbers | LeetCode | Bit Manipulation | Medium | Java |
+
+| 370 | 1310. XOR Queries of a Subarray | LeetCode | Bit Manipulation | Medium | Java |
