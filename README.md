@@ -738,3 +738,5 @@
 | 367 | 1420. Build Array Where You Can Find The Maximum Exactly K Comparisons | LeetCode | Dynamic Programming | Hard | Java |
 
 | 368 | 3894. Traffic Signal Color | LeetCode | Simulation | Easy | Java |
+
+| 369 | 1680. Concatenation of Consecutive Binary Numbers | LeetCode | Bit Manipulation | Medium | Java |
