@@ -744,3 +744,5 @@
 | 370 | 1310. XOR Queries of a Subarray | LeetCode | Bit Manipulation | Medium | Java |
 
 | 371 | 1461. Check If a String Contains All Binary Codes of Size K | LeetCode | Hash Table | Medium | Java |
+
+| 372 | 3964. Minimum Lights to Illuminate a Road | LeetCode | Prefix Sum | Medium | Java |
