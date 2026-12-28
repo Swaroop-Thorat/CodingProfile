@@ -746,3 +746,5 @@
 | 371 | 1461. Check If a String Contains All Binary Codes of Size K | LeetCode | Hash Table | Medium | Java |
 
 | 372 | 3964. Minimum Lights to Illuminate a Road | LeetCode | Prefix Sum | Medium | Java |
+
+| 373 | 2997. Minimum Number of Operations to Make Array XOR Equal to K | LeetCode | Bit Manipulation | Medium | Java |
