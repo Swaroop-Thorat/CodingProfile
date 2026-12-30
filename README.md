@@ -754,3 +754,5 @@
 | 375 | 1404. Number of Steps to Reduce a Number in Binary Representation to One | LeetCode | Bit Manipulation | Medium | Java |
 
 | 376 | 1915. Number of Wonderful Substrings | LeetCode | Bit Manipulation | Medium | Java |
+
+| 377 | GFG. Bridge and Torch | GeeksforGeeks | Dynamic Programming | N/A | Java |
