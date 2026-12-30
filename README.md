@@ -748,3 +748,5 @@
 | 372 | 3964. Minimum Lights to Illuminate a Road | LeetCode | Prefix Sum | Medium | Java |
 
 | 373 | 2997. Minimum Number of Operations to Make Array XOR Equal to K | LeetCode | Bit Manipulation | Medium | Java |
+
+| 374 | 2053. Kth Distinct String in an Array | LeetCode | Hash Table | Easy | Java |
