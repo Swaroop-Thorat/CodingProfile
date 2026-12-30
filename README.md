@@ -756,3 +756,5 @@
 | 376 | 1915. Number of Wonderful Substrings | LeetCode | Bit Manipulation | Medium | Java |
 
 | 377 | GFG. Bridge and Torch | GeeksforGeeks | Dynamic Programming | N/A | Java |
+
+| 378 | GFG. Minimum Subsets with Distinct | GeeksforGeeks | Hash | N/A | Java |
