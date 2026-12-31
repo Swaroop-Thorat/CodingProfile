@@ -760,3 +760,5 @@
 | 378 | GFG. Minimum Subsets with Distinct | GeeksforGeeks | Hash | N/A | Java |
 
 | 379 | 853. Car Fleet | LeetCode | Sorting | Medium | Java |
+
+| 380 | 806. Number of Lines To Write String | LeetCode | String | Easy | Java |
