@@ -764,3 +764,5 @@
 | 380 | 806. Number of Lines To Write String | LeetCode | String | Easy | Java |
 
 | 381 | 1828. Queries on Number of Points Inside a Circle | LeetCode | Math | Medium | Java |
+
+| 382 | 1302. Deepest Leaves Sum | LeetCode | Binary Tree | Medium | Java |
