@@ -758,3 +758,5 @@
 | 377 | GFG. Bridge and Torch | GeeksforGeeks | Dynamic Programming | N/A | Java |
 
 | 378 | GFG. Minimum Subsets with Distinct | GeeksforGeeks | Hash | N/A | Java |
+
+| 379 | 853. Car Fleet | LeetCode | Sorting | Medium | Java |
