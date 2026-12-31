@@ -766,3 +766,5 @@
 | 381 | 1828. Queries on Number of Points Inside a Circle | LeetCode | Math | Medium | Java |
 
 | 382 | 1302. Deepest Leaves Sum | LeetCode | Binary Tree | Medium | Java |
+
+| 383 | 1526. Minimum Number of Increments on Subarrays to Form a Target Array | LeetCode | Array | Hard | Java |
