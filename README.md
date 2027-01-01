@@ -770,3 +770,5 @@
 | 383 | 1526. Minimum Number of Increments on Subarrays to Form a Target Array | LeetCode | Array | Hard | Java |
 
 | 384 | 2193. Minimum Number of Moves to Make Palindrome | LeetCode | Two Pointers | Hard | Java |
+
+| 385 | 486. Predict the Winner | LeetCode | Dynamic Programming | Medium | Java |
