@@ -772,3 +772,5 @@
 | 384 | 2193. Minimum Number of Moves to Make Palindrome | LeetCode | Two Pointers | Hard | Java |
 
 | 385 | 486. Predict the Winner | LeetCode | Dynamic Programming | Medium | Java |
+
+| 386 | 3862. Find the Smallest Balanced Index | LeetCode | Prefix Sum | Medium | Java |
