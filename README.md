@@ -768,3 +768,5 @@
 | 382 | 1302. Deepest Leaves Sum | LeetCode | Binary Tree | Medium | Java |
 
 | 383 | 1526. Minimum Number of Increments on Subarrays to Form a Target Array | LeetCode | Array | Hard | Java |
+
+| 384 | 2193. Minimum Number of Moves to Make Palindrome | LeetCode | Two Pointers | Hard | Java |
