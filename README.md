@@ -774,3 +774,5 @@
 | 385 | 486. Predict the Winner | LeetCode | Dynamic Programming | Medium | Java |
 
 | 386 | 3862. Find the Smallest Balanced Index | LeetCode | Prefix Sum | Medium | Java |
+
+| 387 | 1796. Second Largest Digit in a String | LeetCode | String | Easy | Java |
