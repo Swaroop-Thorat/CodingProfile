@@ -776,3 +776,5 @@
 | 386 | 3862. Find the Smallest Balanced Index | LeetCode | Prefix Sum | Medium | Java |
 
 | 387 | 1796. Second Largest Digit in a String | LeetCode | String | Easy | Java |
+
+| 388 | 646. Maximum Length of Pair Chain | LeetCode | Greedy | Medium | Java |
